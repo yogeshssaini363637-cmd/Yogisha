@@ -1,5 +1,5 @@
 [build]
-  command = "npm run build"
+  command = "bun install && bun run build"
   publish = "dist"
 
 # Single-page app routing fallback for Netlify
