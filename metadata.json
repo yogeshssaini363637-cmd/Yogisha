@@ -1,0 +1,6 @@
+{
+  "name": "Vesper — Voice AI Companion",
+  "description": "Real-time voice-to-voice AI assistant with a sharp, playful personality and live browser actions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
